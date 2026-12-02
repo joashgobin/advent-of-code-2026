@@ -101,13 +101,12 @@ int test(const char *filename){
       }
   }
 
-  // printf("smallest count: %d, value: %d\n",arr[first_idx+1],arr[first_idx]);
+  printf("smallest count: %d, value: %d\n",arr[first_idx+1],arr[first_idx]);
 
   for (int i=0;i<line_count;i++){
-      printf("value: %d, count: %d\n", arr[i*2],arr[i*2+1]);
       if (arr[i*2+1]>0){
           // only display if count exceeds zero
-          // printf("value: %d, count: %d\n", arr[i*2],arr[i*2+1]);
+          printf("value: %d, count: %d\n", arr[i*2],arr[i*2+1]);
 
           if (arr[i*2+1]>arr[first_idx+1]){
               third_idx = second_idx;

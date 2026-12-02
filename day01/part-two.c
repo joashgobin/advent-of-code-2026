@@ -41,7 +41,7 @@ int test(const char *filename){
   fclose(fpr);
 
   int first_idx=0,second_idx=0,third_idx=0;
-  int highest_count = 0;
+  int largest_count = 0;
   // for every number being counted
   for (int i=0;i<line_count;i++){
 
@@ -55,8 +55,8 @@ int test(const char *filename){
               break;
           }
 
-          if (arr[i*2+1]<highest_count){
-              highest_count = arr[i*2+1];
+          if (arr[i*2+1]<largest_count){
+              largest_count = arr[i*2+1];
               first_idx=i*2;
               second_idx=i*2;
               third_idx=i*2;
@@ -64,13 +64,12 @@ int test(const char *filename){
       }
   }
 
-  // printf("smallest count: %d, value: %d\n",arr[first_idx+1],arr[first_idx]);
+  printf("largest count: %d, value: %d\n",arr[first_idx+1],arr[first_idx]);
 
   for (int i=0;i<line_count;i++){
-      printf("value: %d, count: %d\n", arr[i*2],arr[i*2+1]);
       if (arr[i*2+1]>0){
           // only display if count exceeds zero
-          // printf("value: %d, count: %d\n", arr[i*2],arr[i*2+1]);
+          printf("value: %d, count: %d\n", arr[i*2],arr[i*2+1]);
 
           if (arr[i*2+1]<arr[first_idx+1]){
               third_idx = second_idx;
