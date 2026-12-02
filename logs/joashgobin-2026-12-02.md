@@ -5,3 +5,4 @@
 - Format c files
 - Added Makefile
 - Added phony
+- Tweak command

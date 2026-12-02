@@ -1,3 +1,3 @@
 .PHONY: format
 format:
-	clang-format -i **/*.c
+	find . -type f -name "*.c" -exec clang-format -i {} +
