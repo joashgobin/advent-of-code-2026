@@ -4,3 +4,4 @@
 - Tweaks
 - Format c files
 - Added Makefile
+- Added phony
