@@ -3,3 +3,4 @@
 - Updated comments for day 1
 - Tweaks
 - Format c files
+- Added Makefile
