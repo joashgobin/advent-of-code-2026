@@ -84,9 +84,9 @@ int test(const char *filename){
       }
   }
 
-  printf("first highest: %d\n",arr[first_idx]);
-  printf("second highest: %d\n",arr[second_idx]);
-  printf("third highest: %d\n",arr[third_idx]);
+  printf("first lowest: %d\n",arr[first_idx]);
+  printf("second lowest: %d\n",arr[second_idx]);
+  printf("third lowest: %d\n",arr[third_idx]);
   printf("product: %d\n",arr[first_idx]*arr[second_idx]*arr[third_idx]);
 
   free(arr);
