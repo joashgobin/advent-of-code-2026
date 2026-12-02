@@ -46,21 +46,14 @@ int test(const char *filename) {
     arr[lineNumber * 2 + 1] = 0;
     lineNumber++;
   }
-
   fclose(fpr);
 
   int first_idx = 0, second_idx = 0, third_idx = 0;
   int largest_count = 0;
-  // for every number being counted
   for (int i = 0; i < line_count; i++) {
-
-    // for every number being compared to the number being counted
     for (int j = 0; j < line_count; j++) {
-      // if number being compared matches the number being counted
       if (arr[j * 2] == arr[i * 2]) {
-        // increment tally for number being counted
         arr[j * 2 + 1]++;
-        // stop count tallying for recurrent instances of the same number
         break;
       }
 
@@ -72,14 +65,11 @@ int test(const char *filename) {
       }
     }
   }
-
   printf("largest count: %d, value: %d\n", arr[first_idx + 1], arr[first_idx]);
 
   for (int i = 0; i < line_count; i++) {
     if (arr[i * 2 + 1] > 0) {
-      // only display if count exceeds zero
       printf("value: %d, count: %d\n", arr[i * 2], arr[i * 2 + 1]);
-
       if (arr[i * 2 + 1] < arr[first_idx + 1]) {
         third_idx = second_idx;
         second_idx = first_idx;

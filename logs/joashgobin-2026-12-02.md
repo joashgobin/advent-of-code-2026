@@ -6,3 +6,4 @@
 - Added Makefile
 - Added phony
 - Tweak command
+- Removed comments 
